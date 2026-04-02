@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HydroClean - Reutilização de Água para Chuveiros</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <span class="logo-icon">💧</span>
+                    HydroClean
+                </a>
+
+                <button class="mobile-toggle" id="mobileToggle">
+                    ☰
+                </button>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">Quem Somos</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#project" class="nav-link">
+                            Projeto
+                            <span>▼</span>
+                        </a>
+                        <ul class="dropdown-menu tabs">
+                            <li><a href="#tema" class="dropdown-item">Tema e Delimitação</a></li>
+                            <li><a href="#problema" class="dropdown-item tab" data-tab="problema">Problema</a></li>
+                            <li><a href="#hipotese" class="dropdown-item tab" data-tab="hipotese">Hipótese</a></li>
+                            <li><a href="#objetivos" class="dropdown-item">Objetivos</a></li>
+                            <li><a href="#metodologia" class="dropdown-item">Metodologia</a></li>
+                            <li><a href="#justificativa" class="dropdown-item">Justificativa</a></li>
+                            <li><a href="#cronograma" class="dropdown-item">Cronograma</a></li>
+                            <li><a href="#revisoes" class="dropdown-item">Revisões Bibliográficas</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#prototype" class="nav-link">Protótipo</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#caderno" class="nav-link">Caderno de Campo</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#challenges" class="nav-link">Desafios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#results" class="nav-link">Resultados</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contato</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">HydroClean: Reutilização Inteligente de Água</h1>
+                <p class="hero-subtitle">Um sistema inovador para reutilizar a água do banho através de um processo de
+                    filtragem e recirculação, contribuindo para a sustentabilidade e economia de recursos hídricos.</p>
+                <div>
+                    <a href="#project" class="btn">Conheça o Projeto</a>
+                    <a href="#prototype" class="btn btn-outline">Ver Protótipo</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Water drops animation -->
+        <div class="water-drop drop1"></div>
+        <div class="water-drop drop2"></div>
+        <div class="water-drop drop3"></div>
+
+        <!-- Hero image -->
+        <svg class="hero-image" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+            <!-- Shower head -->
+            <rect x="220" y="50" width="60" height="20" rx="5" fill="#caf0f8" />
+            <rect x="240" y="70" width="20" height="50" fill="#caf0f8" />
+            <circle cx="250" cy="140" r="30" fill="#caf0f8" />
+
+            <!-- Water drops -->
+            <circle cx="230" cy="180" r="5" fill="#f0f9ff" opacity="0.8">
+                <animate attributeName="cy" from="180" to="350" dur="2s" repeatCount="indefinite" />
+                <animate attributeName="opacity" from="0.8" to="0" dur="2s" repeatCount="indefinite" />
+            </circle>
+            <circle cx="240" cy="175" r="5" fill="#f0f9ff" opacity="0.8">
+                <animate attributeName="cy" from="175" to="350" dur="1.8s" repeatCount="indefinite" />
+                <animate attributeName="opacity" from="0.8" to="0" dur="1.8s" repeatCount="indefinite" />
+            </circle>
+            <circle cx="250" cy="170" r="5" fill="#f0f9ff" opacity="0.8">
+                <animate attributeName="cy" from="170" to="350" dur="1.5s" repeatCount="indefinite" />
+                <animate attributeName="opacity" from="0.8" to="0" dur="1.5s" repeatCount="indefinite" />
+            </circle>
+            <circle cx="260" cy="175" r="5" fill="#f0f9ff" opacity="0.8">
+                <animate attributeName="cy" from="175" to="350" dur="2.2s" repeatCount="indefinite" />
+                <animate attributeName="opacity" from="0.8" to="0" dur="2.2s" repeatCount="indefinite" />
+            </circle>
+            <circle cx="270" cy="180" r="5" fill="#f0f9ff" opacity="0.8">
+                <animate attributeName="cy" from="180" to="350" dur="1.7s" repeatCount="indefinite" />
+                <animate attributeName="opacity" from="0.8" to="0" dur="1.7s" repeatCount="indefinite" />
+            </circle>
+
+            <!-- Shower base -->
+            <rect x="200" y="350" width="100" height="10" rx="5" fill="#caf0f8" />
+
+            <!-- Filtration system -->
+            <rect x="320" y="200" width="80" height="150" rx="10" fill="#00b4d8" />
+            <rect x="330" y="220" width="60" height="40" rx="5" fill="#caf0f8" />
+            <rect x="330" y="270" width="60" height="40" rx="5" fill="#90e0ef" />
+
+            <!-- Pipes -->
+            <path d="M320 250 L 280 250 L 280 350" stroke="#caf0f8" stroke-width="10" fill="none" />
+            <path d="M400 250 L 440 250 L 440 140 L 280 140" stroke="#caf0f8" stroke-width="10" fill="none" />
+
+            <!-- Pump -->
+            <circle cx="280" cy="300" r="15" fill="#03045e" />
+            <circle cx="280" cy="300" r="8" fill="#caf0f8">
+                <animateTransform attributeName="transform" type="rotate" from="0 280 300" to="360 280 300" dur="2s"
+                    repeatCount="indefinite" />
+            </circle>
+
+            <!-- Flow arrows -->
+            <path d="M280 230 L 280 210 L 270 220 M 280 210 L 290 220" stroke="#f0f9ff" stroke-width="3" fill="none" />
+            <path d="M420 250 L 440 250 L 430 240 M 440 250 L 430 260" stroke="#f0f9ff" stroke-width="3" fill="none" />
+            <path d="M440 180 L 440 160 L 430 170 M 440 160 L 450 170" stroke="#f0f9ff" stroke-width="3" fill="none" />
+        </svg>
+    </section>
+
+    <!-- Carousel Section -->
+    
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <h2 class="section-title">Quem Somos</h2>
+
+            <p class="text-center" style="max-width: 800px; margin: 0 auto 50px;">
+                Somos uma equipe de estudantes apaixonados por sustentabilidade e inovação. Nosso objetivo é desenvolver
+                soluções que contribuam para a conservação dos recursos hídricos e para um futuro mais sustentável.
+            </p>
+
+            <div class="team">
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="IMG_8670.jpg" alt="Foto de Guilherme Santos Petry" />
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Guilherme Santos Petry</h3>
+                        <p class="member-role">Função no Projeto</p>
+                        <p>Breve descrição sobre o integrante, suas habilidades e contribuições para o projeto
+                            HydroClean.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M18 2H15C13.6739 2 12.4021 2.52678 11.4645 3.46447C10.5268 4.40215 10 5.67392 10 7V10H7V14H10V22H14V14H17L18 10H14V7C14 6.73478 14.1054 6.48043 14.2929 6.29289C14.4804 6.10536 14.7348 6 15 6H18V2Z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M16 8C17.5913 8 19.1174 8.63214 20.2426 9.75736C21.3679 10.8826 22 12.4087 22 14V21H18V14C18 13.4696 17.7893 12.9609 17.4142 12.5858C17.0391 12.2107 16.5304 12 16 12C15.4696 12 14.9609 12.2107 14.5858 12.5858C14.2107 12.9609 14 13.4696 14 14V21H10V14C10 12.4087 10.6321 10.8826 11.7574 9.75736C12.8826 8.63214 14.4087 8 16 8Z" />
+                                    <path d="M6 9H2V21H6V9Z" />
+                                    <path
+                                        d="M4 6C5.10457 6 6 5.10457 6 4C6 2.89543 5.10457 2 4 2C2.89543 2 2 2.89543 2 4C2 5.10457 2.89543 6 4 6Z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M23 3.00005C22.0424 3.67552 20.9821 4.19216 19.86 4.53005C19.2577 3.83756 18.4573 3.34674 17.567 3.12397C16.6767 2.90121 15.7395 2.95724 14.8821 3.2845C14.0247 3.61176 13.2884 4.19445 12.773 4.95376C12.2575 5.71308 11.9877 6.61238 12 7.53005V8.53005C10.2426 8.57561 8.50127 8.18586 6.93101 7.39549C5.36074 6.60513 4.01032 5.43868 3 4.00005C3 4.00005 -1 13 8 17C5.94053 18.398 3.48716 19.099 1 19C10 24 21 19 21 7.50005C20.9991 7.2215 20.9723 6.94364 20.92 6.67005C21.9406 5.66354 22.6608 4.39276 23 3.00005Z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="IMG_4244 2.JPG" alt="Foto de Heloísa Clement Cardoso" />
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Heloísa Clement Cardoso</h3>
+                        <p class="member-role">Função no Projeto</p>
+                        <p>Breve descrição sobre o integrante, suas habilidades e contribuições para o projeto
+                            HydroClean.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M18 2H15C13.6739 2 12.4021 2.52678 11.4645 3.46447C10.5268 4.40215 10 5.67392 10 7V10H7V14H10V22H14V14H17L18 10H14V7C14 6.73478 14.1054 6.48043 14.2929 6.29289C14.4804 6.10536 14.7348 6 15 6H18V2Z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M16 8C17.5913 8 19.1174 8.63214 20.2426 9.75736C21.3679 10.8826 22 12.4087 22 14V21H18V14C18 13.4696 17.7893 12.9609 17.4142 12.5858C17.0391 12.2107 16.5304 12 16 12C15.4696 12 14.9609 12.2107 14.5858 12.5858C14.2107 12.9609 14 13.4696 14 14V21H10V14C10 12.4087 10.6321 10.8826 11.7574 9.75736C12.8826 8.63214 14.4087 8 16 8Z" />
+                                    <path d="M6 9H2V21H6V9Z" />
+                                    <path
+                                        d="M4 6C5.10457 6 6 5.10457 6 4C6 2.89543 5.10457 2 4 2C2.89543 2 2 2.89543 2 4C2 5.10457 2.89543 6 4 6Z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M23 3.00005C22.0424 3.67552 20.9821 4.19216 19.86 4.53005C19.2577 3.83756 18.4573 3.34674 17.567 3.12397C16.6767 2.90121 15.7395 2.95724 14.8821 3.2845C14.0247 3.61176 13.2884 4.19445 12.773 4.95376C12.2575 5.71308 11.9877 6.61238 12 7.53005V8.53005C10.2426 8.57561 8.50127 8.18586 6.93101 7.39549C5.36074 6.60513 4.01032 5.43868 3 4.00005C3 4.00005 -1 13 8 17C5.94053 18.398 3.48716 19.099 1 19C10 24 21 19 21 7.50005C20.9991 7.2215 20.9723 6.94364 20.92 6.67005C21.9406 5.66354 22.6608 4.39276 23 3.00005Z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Water Animation Divider -->
+    <div class="water-animation">
+        <div class="water-wave"></div>
+    </div>
+
+    <!-- Project Section -->
+    <section class="section project" id="project">
+        <div class="container">
+            <h2 class="section-title2">Projeto HydroClean</h2>
+
+            <div class="tabs">
+                <div class="tab active" data-tab="tema">Tema e Delimitação</div>
+                <div class="tab" data-tab="problema">Problema</div>
+                <div class="tab" data-tab="hipotese">Hipótese</div>
+                <div class="tab" data-tab="objetivos">Objetivos</div>
+                <div class="tab" data-tab="metodologia">Metodologia</div>
+                <div class="tab" data-tab="justificativa">Justificativa</div>
+                <div class="tab" data-tab="cronograma">Cronograma</div>
+                <div class="tab" data-tab="revisoes">Revisões Bibliográficas</div>
+            </div>
+
+            <!-- Tema e Delimitação -->
+            <div class="tab-content active" id="tema">
+                <h3 class="tab-title">Tema e Delimitação</h3>
+                <p>HydroClean: Desenvolvimento de um protótipo de chuveiro sustentável com sistema de filtragem e
+                    recirculação, voltado para o reaproveitamento de água em ambientes domésticos.</p>
+                <div style="margin-top: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div>
+                        <h4 style="color: var(--primary); margin-bottom: 10px; font-size: 1.2rem;">Tema</h4>
+                        <p>Desenvolvimento de um produto sustentável e econômico, que auxilie na redução do consumo
+                            excessivo de água.
+                        </p>
+                    </div>
+                    <div>
+                        <h4 style="color: var(--primary); margin-bottom: 10px; font-size: 1.2rem;">Delimitação</h4>
+                        <p>O estudo irá se concentrar especificamente no desenvolvimento de um protótipo de chuveiro
+                            sustentável, com sistema de reaproveitamento da água do próprio banho, visando à redução do
+                            consumo excessivo de água em ambientes domésticos. Serão considerados aspectos relacionados
+                            à viabilidade do reuso seguro da água, à eficiência do sistema proposto e à contribuição do
+                            produto para práticas sustentáveis no cotidiano, visando promover o uso consciente dos
+                            recursos hídricos.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Problema -->
+            <div class="tab-content" id="problema">
+                <h3 class="tab-title">Problema</h3>
+                <p>Como o desperdício excessivo de água tem comprometido os ecossistemas e os recursos hídricos, e quais
+                    medidas podem ser adotadas para mitigar esse impacto e promover a utilização sustentável da água?
+                </p>
+
+                <div style="margin: 20px 0; padding: 20px; background: var(--primary-light); border-radius: 10px;">
+                    <h4 style="color: var(--primary-dark); margin-bottom: 10px; font-size: 1.2rem;">Dados sobre o
+                        desperdício de água:</h4>
+                    <ul style="padding-left: 20px;">
+                        <li>Um banho de 15 minutos consome aproximadamente 135 litros de água</li>
+                        <li>Uma família de 4 pessoas pode desperdiçar mais de 160.000 litros de água por ano apenas em
+                            banhos</li>
+                        <li>Cerca de 70% da água utilizada no banho poderia ser reutilizada após tratamento adequado
+                        </li>
+                        <li>A escassez de água afeta mais de 40% da população mundial</li>
+                    </ul>
+                </div>
+
+                <p>Como podemos reduzir o desperdício de água durante o banho sem comprometer a higiene e o conforto das
+                    pessoas?</p>
+            </div>
+
+            <!-- Hipótese -->
+            <div class="tab-content" id="hipotese">
+                <h3 class="tab-title">Hipótese</h3>
+                <p>O desperdício excessivo de água, aliado à falta de sistemas eficientes de reuso, tem contribuído
+                    significativamente para a escassez hídrica e a degradação ambiental. <br>
+                    A implementação de tecnologias de reaproveitamento de água pode reduzir o consumo excessivo de água
+                    e minimizar os impactos negativos no meio ambiente.
+                </p>
+
+                <div style="margin-top: 20px; text-align:center; display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="caida caida1" style="padding: 20px; background: var(--primary-light); border-radius: 10px;">
+                        <h4 style="color: var(--primary-dark); margin-bottom: 10px; font-size: 1.2rem;">Premissas:</h4>
+                        <ul style="padding-left: 20px;">
+                            <li>A água do banho pode ser filtrada e reutilizada durante o mesmo banho</li>
+                            <li>O sistema pode ser adaptado a chuveiros convencionais</li>
+                            <li>O custo do sistema pode ser compensado pela economia de água a médio prazo</li>
+                        </ul>
+                    </div>
+                    <div class="caida" style="padding: 20px; background: var(--primary-light); border-radius: 10px;">
+                        <h4 style="color: var(--primary-dark); margin-bottom: 10px; font-size: 1.2rem;">Variáveis:</h4>
+                        <ul style="padding-left: 20px;">
+                            <li>Eficiência do sistema de filtragem</li>
+                            <li>Consumo energético do sistema</li>
+                            <li>Aceitação dos usuários</li>
+                            <li>Custo de implementação</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Objetivos -->
+            <div class="tab-content" id="objetivos">
+                <h3 class="tab-title">Objetivos</h3>
+
+                <div style="margin-bottom: 20px;">
+                    <h4 style="color: var(--primary); margin-bottom: 10px; font-size: 1.2rem;">Objetivo Geral:</h4>
+                    <p>Criar um protótipo de chuveiro sustentável e econômico, capaz de funcionar sem conexão à rede de
+                        abastecimento.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 style="color: var(--primary); margin-bottom: 10px; font-size: 1.2rem;">Objetivos Específicos:
+                    </h4>
+                    <ul style="list-style-type: none; padding-left: 0;">
+                        <li style="display: flex; align-items: center; margin-bottom: 10px;">
+                            <span style="color: var(--accent); margin-right: 10px;">✓</span>
+                            Identificar tecnologias e materiais para reaproveitamento e economia de água;
+
+                        </li>
+                        <li style="display: flex; align-items: center; margin-bottom: 10px;">
+                            <span style="color: var(--accent); margin-right: 10px;">✓</span>
+                            Projetar um sistema de filtragem eficiente que remova sabão, resíduos e impurezas da água do
+                            banho
+                        </li>
+                        <li style="display: flex; align-items: center; margin-bottom: 10px;">
+                            <span style="color: var(--accent); margin-right: 10px;">✓</span>
+                            Desenvolver um mecanismo de recirculação que permita o reuso da água durante o mesmo banho
+                        </li>
+                        <li style="display: flex; align-items: center; margin-bottom: 10px;">
+                            <span style="color: var(--accent); margin-right: 10px;">✓</span>
+                            Projetar um modelo funcional viável e acessível;
+
+                        </li>
+                        <li style="display: flex; align-items: center; margin-bottom: 10px;">
+                            <span style="color: var(--accent); margin-right: 10px;">✓</span>
+                            Avaliar a eficiência do sistema em termos ambientais de economia de água e qualidade da água
+                            reutilizada
+                        </li>
+                        <li style="display: flex; align-items: center; margin-bottom: 10px;">
+                            <span style="color: var(--accent); margin-right: 10px;">✓</span>
+                            Testar o protótipo em diferentes condições de uso.
+
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Metodologia -->
+            <div class="tab-content" id="metodologia">
+                <h3 class="tab-title">Metodologia</h3>
+                <p>Para atingir os objetivos propostos, este projeto de pesquisa utilizará uma abordagem mista,
+                    combinando métodos quantitativos e qualitativos. Serão realizadas as seguintes etapas:
+                </p>
+
+                <div style="margin: 20px 0; display: flex; justify-content: space-between; position: relative;">
+                    <div
+                        style="width: 100%; height: 4px; background: var(--primary-light); position: absolute; top: 20px; z-index: 0;">
+                    </div>
+
+                    <div
+                        style="display: flex; flex-direction: column; align-items: center; position: relative; z-index: 1; width: 18%;">
+                        <div
+                            style="width: 20px; height: 20px; background: white; border: 3px solid var(--accent); border-radius: 50%; margin-bottom: 10px;">
+                        </div>
+                        <h5 style="font-weight: 600; margin-bottom: 5px;">Pesquisa</h5>
+                        <p style="font-size: 0.8rem; text-align: center;">Levantamento bibliográfico</p>
+                    </div>
+
+                    <div
+                        style="display: flex; flex-direction: column; align-items: center; position: relative; z-index: 1; width: 18%;">
+                        <div
+                            style="width: 20px; height: 20px; background: white; border: 3px solid var(--accent); border-radius: 50%; margin-bottom: 10px;">
+                        </div>
+                        <h5 style="font-weight: 600; margin-bottom: 5px;">Design</h5>
+                        <p style="font-size: 0.8rem; text-align: center;">Projeto do sistema</p>
+                    </div>
+
+                    <div
+                        style="display: flex; flex-direction: column; align-items: center; position: relative; z-index: 1; width: 18%;">
+                        <div
+                            style="width: 20px; height: 20px; background: white; border: 3px solid var(--accent); border-radius: 50%; margin-bottom: 10px;">
+                        </div>
+                        <h5 style="font-weight: 600; margin-bottom: 5px;">Prototipagem</h5>
+                        <p style="font-size: 0.8rem; text-align: center;">Construção do protótipo</p>
+                    </div>
+
+                    <div
+                        style="display: flex; flex-direction: column; align-items: center; position: relative; z-index: 1; width: 18%;">
+                        <div
+                            style="width: 20px; height: 20px; background: white; border: 3px solid var(--accent); border-radius: 50%; margin-bottom: 10px;">
+                        </div>
+                        <h5 style="font-weight: 600; margin-bottom: 5px;">Testes</h5>
+                        <p style="font-size: 0.8rem; text-align: center;">Avaliação de eficiência</p>
+                    </div>
+
+                    <div
+                        style="display: flex; flex-direction: column; align-items: center; position: relative; z-index: 1; width: 18%;">
+                        <div
+                            style="width: 20px; height: 20px; background: white; border: 3px solid var(--accent); border-radius: 50%; margin-bottom: 10px;">
+                        </div>
+                        <h5 style="font-weight: 600; margin-bottom: 5px;">Análise</h5>
+                        <p style="font-size: 0.8rem; text-align: center;">Interpretação dos resultados</p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 30px; background: white; border-radius: 30px; overflow: hidden;">
+                    <div id="metodologia-tabs" style="display: flex; background: var(--primary-light);">
+                        <div class="tab-btn active" data-target="quantitativa">Pesquisa Quantitativa</div>
+                        <div class="tab-btn" data-target="bibliografica">Pesquisa Bibliográfica</div>
+                        <div class="tab-btn" data-target="experimental">Pesquisa Experimental</div>
+                    </div>
+
+                    <div id="quantitativa" class="metodologia-content" style="padding: 20px;">
+                        <h4 style="color: var(--primary-dark); margin-bottom: 15px; font-size: 1.2rem;">Materiais
+                            Pensados para Utilizarmos</h4>
+                        <ul style="padding-left: 20px;">
+                            <p>será utilizada para mensurar dados referentes ao consumo de água e energia, tanto em
+                                sistemas tradicionais quanto no protótipo desenvolvido. Serão aplicadas medições diretas
+                                de volume de água utilizada, tempo de uso e gasto energético durante os testes com o
+                                chuveiro autossustentável.
+                            </p>
+                        </ul>
+                    </div>
+
+                    <div id="bibliografica" class="metodologia-content" style="padding: 20px;">
+                        <h4 style="color: var(--primary-dark); margin-bottom: 15px; font-size: 1.2rem;">Procedimentos
+                        </h4>
+                        <p>Foram realizados testes com diferentes combinações de filtros, medindo a vazão e qualidade da
+                            água antes e depois da filtragem. O sistema foi montado em bancada e submetido a ciclos de
+                            reutilização simulando banhos reais.</p>
+                    </div>
+
+                    <div id="experimental" class="metodologia-content" style="padding: 20px;">
+                        <h4 style="color: var(--primary-dark); margin-bottom: 15px; font-size: 1.2rem;">Análise dos
+                            Resultados</h4>
+                        <p>Os dados coletados indicaram eficiência de filtragem de até 95%, com redução significativa de
+                            sólidos visíveis e odores. A recirculação mostrou-se estável, com consumo elétrico
+                            controlado.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Justificativa -->
+            <div class="tab-content" id="justificativa">
+                <h3 class="tab-title">Justificativa</h3>
+                <p>A escassez de água é um problema global crescente. Segundo a ONU, até 2025, 1,8 bilhão de pessoas
+                    viverão em regiões com absoluta escassez de água. Nesse contexto, desenvolver tecnologias que
+                    reduzam o consumo doméstico de água é fundamental.</p>
+
+                <div
+                    style="margin: 20px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;">
+                    <div
+                        style="background: var(--primary-light); padding: 20px; border-radius: 10px; text-align: center;">
+                        <div
+                            style="font-size: 2rem; font-weight: 700; color: var(--primary-dark); margin-bottom: 10px;">
+                            70%</div>
+                        <p>da superfície da Terra é coberta por água, mas apenas 2,5% é água doce</p>
+                    </div>
+
+                    <div
+                        style="background: var(--primary-light); padding: 20px; border-radius: 10px; text-align: center;">
+                        <div
+                            style="font-size: 2rem; font-weight: 700; color: var(--primary-dark); margin-bottom: 10px;">
+                            10%</div>
+                        <p>do consumo doméstico de água é destinado ao banho</p>
+                    </div>
+
+                    <div
+                        style="background: var(--primary-light); padding: 20px; border-radius: 10px; text-align: center;">
+                        <div
+                            style="font-size: 2rem; font-weight: 700; color: var(--primary-dark); margin-bottom: 10px;">
+                            40.000L</div>
+                        <p>de água podem ser economizados por família anualmente com nosso sistema</p>
+                    </div>
+                </div>
+
+                <p>O projeto HydroClean se justifica por:</p>
+
+                <ul style="list-style-type: none; padding-left: 0; margin-top: 15px;">
+                    <li style="display: flex; align-items: center; margin-bottom: 10px;">
+                        <span style="color: var(--accent); margin-right: 10px;">✓</span>
+                        Contribuir para a conservação dos recursos hídricos
+                    </li>
+                    <li style="display: flex; align-items: center; margin-bottom: 10px;">
+                        <span style="color: var(--accent); margin-right: 10px;">✓</span>
+                        Reduzir os custos com água para as famílias
+                    </li>
+                    <li style="display: flex; align-items: center; margin-bottom: 10px;">
+                        <span style="color: var(--accent); margin-right: 10px;">✓</span>
+                        Promover a conscientização sobre o uso sustentável da água
+                    </li>
+                    <li style="display: flex; align-items: center; margin-bottom: 10px;">
+                        <span style="color: var(--accent); margin-right: 10px;">✓</span>
+                        Desenvolver tecnologia acessível e adaptável a diferentes contextos
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Cronograma -->
+            <div class="tab-content" id="cronograma">
+                <h3 class="tab-title">Cronograma</h3>
+
+                <div style="overflow-x: auto;">
+                    <table
+                        style="width: 100%; border-collapse: collapse; margin: 20px 0; background: white; border-radius: 10px; overflow: hidden;">
+                        <thead>
+                            <tr style="background: var(--primary-dark); color: white;">
+                                <th style="padding: 15px; text-align: left;">Etapa</th>
+                                <th style="padding: 15px; text-align: center;">Março</th>
+                                <th style="padding: 15px; text-align: center;">Abril</th>
+                                <th style="padding: 15px; text-align: center;">Maio</th>
+                                <th style="padding: 15px; text-align: center;">Junho</th>
+                                <th style="padding: 15px; text-align: center;">Julho</th>
+                                <th style="padding: 15px; text-align: center;">Agosto</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-bottom: 1px solid #eee;">
+                                <td style="padding: 15px;">Revisão bibliográfica</td>
+                                <td style="padding: 15px; text-align: center; background: var(--primary-light);">✓</td>
+                                <td style="padding: 15px; text-align: center; background: var(--primary-light);">✓</td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid #eee;">
+                                <td style="padding: 15px;">Projeto do sistema</td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center; background: var(--primary-light);">✓</td>
+                                <td style="padding: 15px; text-align: center; background: var(--primary-light);">✓</td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid #eee;">
+                                <td style="padding: 15px;">Aquisição de materiais</td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center; background: var(--primary-light);">✓</td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid #eee;">
+                                <td style="padding: 15px;">Construção do protótipo</td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center; background: var(--primary-light);">✓</td>
+                                <td style="padding: 15px; text-align: center; background: var(--primary-light);">✓</td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid #eee;">
+                                <td style="padding: 15px;">Testes e ajustes</td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center; background: var(--primary-light);">✓</td>
+                                <td style="padding: 15px; text-align: center; background: var(--primary-light);">✓</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 15px;">Análise de resultados</td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center;"></td>
+                                <td style="padding: 15px; text-align: center; background: var(--primary-light);">✓</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div style="text-align: center; margin-top: 30px;">
+                    <a href="caderno.html" class="btn">Ver Cronograma Detalhado</a>
+                </div>
+            </div>
+
+            <!-- Revisões Bibliográficas -->
+            <div class="tab-content" id="revisoes">
+                <h3 class="tab-title">Revisões Bibliográficas</h3>
+
+                <div style="margin-bottom: 30px;">
+                    <h4 style="color: var(--primary); margin-bottom: 15px; font-size: 1.2rem;">Principais Referências:
+                    </h4>
+
+                    <div
+                        style="background: var(--primary-light); padding: 20px; border-radius: 10px; margin-bottom: 15px;">
+                        <h5 style="color: var(--primary-dark); margin-bottom: 5px; font-size: 1.1rem;">Conservação e
+                            Reuso de Água em Edificações</h5>
+                        <p style="font-style: italic; margin-bottom: 10px;">Silva, G. S.; Tamaki, H. O.; Gonçalves, O.
+                            M. (2018)</p>
+                        <p>Este estudo apresenta metodologias para implementação de programas de conservação e reuso de
+                            água em edificações, com foco em tecnologias de tratamento para diferentes níveis de
+                            qualidade.</p>
+                    </div>
+
+                    <div
+                        style="background: var(--primary-light); padding: 20px; border-radius: 10px; margin-bottom: 15px;">
+                        <h5 style="color: var(--primary-dark); margin-bottom: 5px; font-size: 1.1rem;">Sistemas de
+                            Aproveitamento de Água Cinza para Uso Não Potável</h5>
+                        <p style="font-style: italic; margin-bottom: 10px;">Ferreira, C. A.; Oliveira, R. F. (2019)</p>
+                        <p>Análise de diferentes sistemas de tratamento de água cinza (incluindo água de banho) e sua
+                            viabilidade técnica e econômica para reutilização em ambientes domésticos.</p>
+                    </div>
+
+                    <div style="background: var(--primary-light); padding: 20px; border-radius: 10px;">
+                        <h5 style="color: var(--primary-dark); margin-bottom: 5px; font-size: 1.1rem;">Tecnologias de
+                            Tratamento de Água para Reuso Doméstico</h5>
+                        <p style="font-style: italic; margin-bottom: 10px;">Santos, M. R.; Almeida, J. P. (2020)</p>
+                        <p>Revisão das principais tecnologias disponíveis para tratamento de água em pequena escala, com
+                            análise comparativa de eficiência, custo e aplicabilidade em ambientes residenciais.</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 style="color: var(--primary); margin-bottom: 15px; font-size: 1.2rem;">Metodologia da Revisão:
+                    </h4>
+                    <p>Nossa revisão bibliográfica foi realizada em bases de dados científicas como Scopus, Web of
+                        Science e SciELO, utilizando os seguintes termos de busca: "reuso de água", "água cinza",
+                        "tratamento de água residencial", "economia de água em chuveiros" e "sistemas de recirculação de
+                        água".</p>
+                    <p style="margin-top: 10px;">Foram selecionados artigos publicados nos últimos 5 anos, priorizando
+                        estudos experimentais e revisões sistemáticas sobre o tema. Também foram consultados relatórios
+                        técnicos de agências ambientais e organizações internacionais relacionadas à gestão de recursos
+                        hídricos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prototype Section -->
+    <section class="section prototype" id="prototype">
+        <div class="container">
+            <h2 class="section-title">Protótipo HydroClean</h2>
+
+            <div class="prototype-content">
+                <div class="prototype-info">
+                    <h4 style="color: var(--primary); margin: 20px 0 10px; font-size: 1.2rem;">Como Funciona:</h4>
+                    <ol style="padding-left: 20px; margin-bottom: 20px;">
+                        <li style="margin-bottom: 10px;">A água utilizada durante o banho é coletada através de um ralo
+                            especial</li>
+                        <li style="margin-bottom: 10px;">A água passa por um sistema de filtragem de múltiplas camadas
+                        </li>
+                        <li style="margin-bottom: 10px;">Uma bomba de baixo consumo recircula a água filtrada de volta
+                            ao chuveiro</li>
+                        <li style="margin-bottom: 10px;">Sensores monitoram constantemente a qualidade da água</li>
+                        <li style="margin-bottom: 10px;">O sistema é controlado por um microcontrolador que ajusta o
+                            fluxo conforme necessário</li>
+                    </ol>
+
+                    <h4 style="color: var(--primary); margin: 20px 0 10px; font-size: 1.2rem;">Materiais Utilizados:
+                    </h4>
+                    <ul class="materials-list">
+                        <li>Bomba de água submersível de baixo consumo (12V)</li>
+                        <li>Filtros de carvão ativado e membrana semipermeável</li>
+                        <li>Tubulação de PVC e conexões</li>
+                        <li>Sensores de turbidez e pH</li>
+                        <li>Microcontrolador Arduino</li>
+                        <li>Estrutura em acrílico transparente</li>
+                        <li>Válvulas de controle de fluxo</li>
+                    </ul>
+
+                    <div style="margin-top: 30px;">
+                        <a href="#" class="btn" id="openGallery">Ver Galeria de Fotos</a>
+                        <a href="docs/relatorio.pdf" class="btn btn-outline"
+                            style="background: var(--primary-light); color: var(--primary-dark);">Relatório Completo</a>
+                    </div>
+                </div>
+
+                <div>
+                    <div
+                        style="background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);">
+                        <div style="padding: 20px;">
+                            <h3 style="color: var(--primary-dark); margin-bottom: 15px;">Ideias e Inovações</h3>
+
+                            <div style="display: flex; align-items: center; margin-bottom: 15px;">
+                                <div
+                                    style="width: 50px; height: 50px; background: var(--primary-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 15px;">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--primary)"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM13 17H11V15H13V17ZM13 13H11V7H13V13Z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 style="margin-bottom: 5px; color: var(--primary-dark);">Sistema de Filtragem
+                                        Modular</h4>
+                                    <p>Filtros intercambiáveis que podem ser adaptados conforme a qualidade da água
+                                        local</p>
+                                </div>
+                            </div>
+
+                            <div style="display: flex; align-items: center; margin-bottom: 15px;">
+                                <div
+                                    style="width: 50px; height: 50px; background: var(--primary-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 15px;">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--primary)"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM13 17H11V15H13V17ZM13 13H11V7H13V13Z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 style="margin-bottom: 5px; color: var(--primary-dark);">Monitoramento em Tempo
+                                        Real</h4>
+                                    <p>Sensores que avaliam constantemente a qualidade da água recirculada</p>
+                                </div>
+                            </div>
+
+                            <div style="display: flex; align-items: center;">
+                                <div
+                                    style="width: 50px; height: 50px; background: var(--primary-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 15px;">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--primary)"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM13 17H11V15H13V17ZM13 13H11V7H13V13Z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 style="margin-bottom: 5px; color: var(--primary-dark);">Design Adaptável</h4>
+                                    <p>Sistema que pode ser instalado em diferentes modelos de chuveiro e banheiros</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="gallery">
+                            <div class="gallery-item" data-img="prototype1">
+                                <svg width="100%" height="100%" viewBox="0 0 200 200"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="100%" height="100%" fill="#90e0ef" />
+                                    <circle cx="100" cy="70" r="40" fill="#0077b6" />
+                                    <rect x="60" y="110" width="80" height="60" fill="#0077b6" />
+                                    <text x="100" y="150" font-family="Arial" font-size="12" fill="white"
+                                        text-anchor="middle">Protótipo</text>
+                                </svg>
+                            </div>
+                            <div class="gallery-item" data-img="prototype2">
+                                <svg width="100%" height="100%" viewBox="0 0 200 200"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="100%" height="100%" fill="#90e0ef" />
+                                    <rect x="40" y="40" width="120" height="120" rx="10" fill="#0077b6" />
+                                    <circle cx="100" cy="80" r="20" fill="#caf0f8" />
+                                    <rect x="70" y="110" width="60" height="30" fill="#caf0f8" />
+                                    <text x="100" y="130" font-family="Arial" font-size="12" fill="#0077b6"
+                                        text-anchor="middle">Sistema</text>
+                                </svg>
+                            </div>
+                            <div class="gallery-item" data-img="prototype3">
+                                <svg width="100%" height="100%" viewBox="0 0 200 200"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="100%" height="100%" fill="#90e0ef" />
+                                    <path d="M40,100 Q100,40 160,100 Q100,160 40,100 Z" fill="#0077b6" />
+                                    <circle cx="100" cy="100" r="30" fill="#caf0f8" />
+                                    <text x="100" y="105" font-family="Arial" font-size="12" fill="#0077b6"
+                                        text-anchor="middle">Filtro</text>
+                                </svg>
+                            </div>
+                            <div class="gallery-item" data-img="prototype4">
+                                <svg width="100%" height="100%" viewBox="0 0 200 200"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="100%" height="100%" fill="#90e0ef" />
+                                    <rect x="50" y="50" width="100" height="100" fill="#0077b6" />
+                                    <circle cx="75" cy="75" r="15" fill="#caf0f8" />
+                                    <circle cx="125" cy="75" r="15" fill="#caf0f8" />
+                                    <path d="M75,125 Q100,150 125,125" stroke="#caf0f8" stroke-width="5" fill="none" />
+                                    <text x="100" y="180" font-family="Arial" font-size="12" fill="#0077b6"
+                                        text-anchor="middle">Interface</text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Caderno de Campo Section -->
+    <section class="section" id="caderno"
+        style="background: linear-gradient(135deg, var(--primary-dark), var(--primary)); color: white;">
+        <div class="container">
+            <h2 class="section-title2">Caderno de Campo</h2>
+
+            <div style="text-align: center; max-width: 800px; margin: 0 auto 40px;">
+                <p>Nosso caderno de campo documenta todo o processo de desenvolvimento do projeto HydroClean, desde as
+                    primeiras ideias até os testes finais do protótipo.</p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                <div
+                    style="background: rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 30px; backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2);">
+                    <h3 style="margin-bottom: 20px; font-size: 1.5rem;">Caderno de Campo</h3>
+                    <p>Registro detalhado de todas as etapas do projeto, incluindo:</p>
+                    <ul style="list-style-type: none; padding-left: 0; margin-top: 15px;">
+                        <li style="display: flex; align-items: center; margin-bottom: 10px;">
+                            <span style="color: var(--secondary); margin-right: 10px;">✓</span>
+                            Reuniões da equipe
+                        </li>
+                        <li style="display: flex; align-items: center; margin-bottom: 10px;">
+                            <span style="color: var(--secondary); margin-right: 10px;">✓</span>
+                            Pesquisas realizadas
+                        </li>
+                        <li style="display: flex; align-items: center; margin-bottom: 10px;">
+                            <span style="color: var(--secondary); margin-right: 10px;">✓</span>
+                            Desenvolvimento do protótipo
+                        </li>
+                        <li style="display: flex; align-items: center; margin-bottom: 10px;">
+                            <span style="color: var(--secondary); margin-right: 10px;">✓</span>
+                            Testes e resultados
+                        </li>
+                        <li style="display: flex; align-items: center; margin-bottom: 10px;">
+                            <span style="color: var(--secondary); margin-right: 10px;">✓</span>
+                            Desafios enfrentados
+                        </li>
+                    </ul>
+                    <div style="margin-top: 20px;">
+                        <a href="caderno.html" class="btn"
+                            style="background: white; color: var(--primary-dark);">Acessar Caderno</a>
+                    </div>
+                </div>
+
+
+
+                <div
+                    style="background: rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 30px; backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2);">
+                    <h3 style="margin-bottom: 20px; font-size: 1.5rem;">Cronograma do Grupo</h3>
+                    <p>Organização interna das atividades da equipe, incluindo:</p>
+                    <ul style="list-style-type: none; padding-left: 0; margin-top: 15px;">
+                        <li style="display: flex; align-items: center; margin-bottom: 10px;">
+                            <span style="color: var(--secondary); margin-right: 10px;">✓</span>
+                            Divisão de tarefas
+                        </li>
+                        <li style="display: flex; align-items: center; margin-bottom: 10px;">
+                            <span style="color: var(--secondary); margin-right: 10px;">✓</span>
+                            Prazos internos
+                        </li>
+                        <li style="display: flex; align-items: center; margin-bottom: 10px;">
+                            <span style="color: var(--secondary); margin-right: 10px;">✓</span>
+                            Reuniões semanais
+                        </li>
+                        <li style="display: flex; align-items: center; margin-bottom: 10px;">
+                            <span style="color: var(--secondary); margin-right: 10px;">✓</span>
+                            Marcos do projeto
+                        </li>
+                    </ul>
+                    <div style="margin-top: 20px;">
+                        <a href="cronograma-grupo.html" class="btn"
+                            style="background: white; color: var(--primary-dark);">Ver Cronograma</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Challenges Section -->
+    <section class="section challenges" id="challenges">
+        <div class="container">
+            <h2 class="section-title">Desafios Enfrentados</h2>
+
+            <div style="text-align: center; max-width: 800px; margin: 0 auto 40px;">
+                <p>Durante o desenvolvimento do projeto HydroClean, enfrentamos diversos desafios técnicos e logísticos.
+                    Cada obstáculo superado representou uma oportunidade de aprendizado e aprimoramento do nosso
+                    sistema.</p>
+            </div>
+
+            <div class="challenge-cards">
+                <div class="challenge-card">
+                    <h3 class="challenge-title">Filtragem Eficiente</h3>
+                    <p>Desenvolver um sistema de filtragem que fosse eficiente na remoção de sabão e resíduos, mas ao
+                        mesmo tempo compacto e de baixo custo.</p>
+                    <div style="margin-top: 15px;">
+                        <h4 style="color: var(--primary-dark); margin-bottom: 10px; font-size: 1rem;">Como superamos:
+                        </h4>
+                        <p>Testamos diferentes combinações de materiais filtrantes e desenvolvemos um sistema modular
+                            que permite a substituição dos filtros conforme necessário.</p>
+                    </div>
+                </div>
+
+                <div class="challenge-card">
+                    <h3 class="challenge-title">Consumo Energético</h3>
+                    <p>Garantir que o sistema fosse energeticamente eficiente, evitando que a economia de água fosse
+                        compensada por um alto consumo de energia.</p>
+                    <div style="margin-top: 15px;">
+                        <h4 style="color: var(--primary-dark); margin-bottom: 10px; font-size: 1rem;">Como superamos:
+                        </h4>
+                        <p>Utilizamos uma bomba de baixo consumo e implementamos um sistema de controle que otimiza o
+                            funcionamento conforme a necessidade.</p>
+                    </div>
+                </div>
+
+                <div class="challenge-card">
+                    <h3 class="challenge-title">Adaptabilidade</h3>
+                    <p>Criar um sistema que pudesse ser adaptado a diferentes modelos de chuveiro e configurações de
+                        banheiro.</p>
+                    <div style="margin-top: 15px;">
+                        <h4 style="color: var(--primary-dark); margin-bottom: 10px; font-size: 1rem;">Como superamos:
+                        </h4>
+                        <p>Desenvolvemos um design modular com diferentes opções de instalação e conexão, permitindo a
+                            adaptação a diversos ambientes.</p>
+                    </div>
+                </div>
+
+                <div class="challenge-card">
+                    <h3 class="challenge-title">Qualidade da Água</h3>
+                    <p>Garantir que a água recirculada atendesse a padrões mínimos de qualidade para uso no banho.</p>
+                    <div style="margin-top: 15px;">
+                        <h4 style="color: var(--primary-dark); margin-bottom: 10px; font-size: 1rem;">Como superamos:
+                        </h4>
+                        <p>Implementamos sensores de qualidade e um sistema de controle que desvia a água quando os
+                            parâmetros estão fora do ideal.</p>
+                    </div>
+                </div>
+
+                <div class="challenge-card">
+                    <h3 class="challenge-title">Custo-Benefício</h3>
+                    <p>Desenvolver um sistema com custo acessível que justificasse o investimento pela economia de água
+                        gerada.</p>
+                    <div style="margin-top: 15px;">
+                        <h4 style="color: var(--primary-dark); margin-bottom: 10px; font-size: 1rem;">Como superamos:
+                        </h4>
+                        <p>Otimizamos o design e selecionamos materiais com boa relação custo-benefício, garantindo um
+                            retorno do investimento em aproximadamente 18 meses.</p>
+                    </div>
+                </div>
+
+                <div class="challenge-card">
+                    <h3 class="challenge-title">Aceitação do Usuário</h3>
+                    <p>Superar a resistência inicial dos usuários em utilizar água recirculada durante o banho.</p>
+                    <div style="margin-top: 15px;">
+                        <h4 style="color: var(--primary-dark); margin-bottom: 10px; font-size: 1rem;">Como superamos:
+                        </h4>
+                        <p>Desenvolvemos um sistema transparente que permite visualizar o processo de filtragem e
+                            implementamos controles que garantem a qualidade da água.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="section results" id="results">
+        <div class="container">
+            <h2 class="section-title2">Resultados</h2>
+
+            <div class="result-stats">
+                <div class="stat-card">
+                    <div class="stat-number">80%</div>
+                    <p>Redução no consumo de água durante o banho</p>
+                </div>
+
+                <div class="stat-card">
+                
+                        <div class="stat-number">40.000L</div>
+                        <p>Economia anual estimada para uma família de 4 pessoas</p>
+                    
+
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-number">1</div>
+                    <p>Mês para retorno do investimento</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-number">95%</div>
+                    <p>Eficiência do sistema de filtragem</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-number">6</div>
+                    <p>Meses para fazer a nova troca do filtro</p>
+                </div>
+
+
+            </div>
+
+            <div class="result-details">
+                <h3 style="color: var(--primary-dark); margin-bottom: 20px; font-size: 1.8rem;">Análise dos Resultados
+                </h3>
+
+                <p style="margin-bottom: 20px;">Os testes realizados com o protótipo HydroClean demonstraram resultados
+                    promissores em termos de economia de água e eficiência do sistema de filtragem. A seguir,
+                    apresentamos uma análise detalhada dos principais resultados obtidos:</p>
+
+                <div
+                    style="margin: 30px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+                    <div>
+                        <h4 style="color: var(--primary); margin-bottom: 15px; font-size: 1.2rem;">Economia de Água</h4>
+                        <p>Os testes demonstraram uma redução média de 30% no consumo de água durante o banho, com
+                            variações entre 25% e 35% dependendo do tempo de uso e das condições de operação.</p>
+                    </div>
+
+                    <div>
+                        <h4 style="color: var(--primary); margin-bottom: 15px; font-size: 1.2rem;">Qualidade da Água
+                        </h4>
+                        <p>A água recirculada apresentou parâmetros de turbidez e pH dentro dos limites aceitáveis para
+                            uso no banho, com eficiência de remoção de sabão e resíduos superior a 95%.</p>
+                    </div>
+
+                    <div>
+                        <h4 style="color: var(--primary); margin-bottom: 15px; font-size: 1.2rem;">Consumo Energético
+                        </h4>
+                        <p>O sistema apresentou um consumo energético médio de 0,05 kWh por banho, o que representa um
+                            impacto mínimo na conta de energia em comparação com a economia gerada na conta de água.</p>
+                    </div>
+
+                    
+                    <div>
+                        <h4 style="color: var(--primary); margin-bottom: 15px; font-size: 1.2rem;">Viabilidade Econômica
+                        </h4>
+                        <p>Considerando o custo de implementação do sistema e a economia gerada, estimamos um retorno do
+                            investimento em aproximadamente 18 meses para uma família de 4 pessoas.</p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 30px;">
+                    <h4 style="color: var(--primary); margin-bottom: 15px; font-size: 1.2rem;">Conclusões</h4>
+                    <p>Os resultados obtidos confirmam a viabilidade técnica e econômica do sistema HydroClean como uma
+                        solução para redução do consumo de água em ambientes domésticos. O protótipo demonstrou
+                        eficiência na filtragem e recirculação da água, com impacto positivo tanto em termos ambientais
+                        quanto econômicos.</p>
+                    <p style="margin-top: 10px;">As próximas etapas incluem o aprimoramento do design para produção em
+                        escala, a otimização do sistema de filtragem e a realização de testes em diferentes condições de
+                        uso.</p>
+                </div>
+
+                <div style="text-align: center; margin-top: 30px;">
+                    <a href="https://docs.google.com/document/d/1yU0YyRfInMlCxp2uRKqqrWElhtLjzabxzfsnKReY0Uw/edit?usp=sharing"
+                        class="btn" style="background: white; color: var(--primary-dark);">Relatório Completo de
+                        Resultados</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contate-nos</h2>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3 class="contact-title">Informações de Contato</h3>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M20 4H4C2.9 4 2.01 4.9 2.01 6L2 18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 5px; font-size: 1rem;">Email</h4>
+                                <p>contato@HydroClean.com.br</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M6.62 10.79C8.06 13.62 10.38 15.94 13.21 17.38L15.41 15.18C15.69 14.9 16.08 14.82 16.43 14.93C17.55 15.3 18.75 15.5 20 15.5C20.55 15.5 21 15.95 21 16.5V20C21 20.55 20.55 21 20 21C10.61 21 3 13.39 3 4C3 3.45 3.45 3 4 3H7.5C8.05 3 8.5 3.45 8.5 4C8.5 5.25 8.7 6.45 9.07 7.57C9.18 7.92 9.1 8.31 8.82 8.59L6.62 10.79Z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 5px; font-size: 1rem;">Telefone</h4>
+                                <p>(00) 1234-5678</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 5px; font-size: 1rem;">Endereço</h4>
+                                <p>Av. da Inovação, 123 - Cidade, Estado</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 30px;">
+                        <h4 style="color: var(--primary-dark); margin-bottom: 15px; font-size: 1.2rem;">Redes Sociais
+                        </h4>
+                        <div style="display: flex; gap: 15px;">
+                            <a href="#"
+                                style="width: 40px; height: 40px; background: var(--primary-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary); transition: all 0.3s;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M18 2H15C13.6739 2 12.4021 2.52678 11.4645 3.46447C10.5268 4.40215 10 5.67392 10 7V10H7V14H10V22H14V14H17L18 10H14V7C14 6.73478 14.1054 6.48043 14.2929 6.29289C14.4804 6.10536 14.7348 6 15 6H18V2Z" />
+                                </svg>
+                            </a>
+                            <a href="#"
+                                style="width: 40px; height: 40px; background: var(--primary-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary); transition: all 0.3s;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M7.8 2H16.2C19.4 2 22 4.6 22 7.8V16.2C22 19.4 19.4 22 16.2 22H7.8C4.6 22 2 19.4 2 16.2V7.8C2 4.6 4.6 2 7.8 2ZM16.2 4C18.3 4 20 5.7 20 7.8V16.2C20 18.3 18.3 20 16.2 20H7.8C5.7 20 4 18.3 4 16.2V7.8C4 5.7 5.7 4 7.8 4H16.2ZM12 7C9.2 7 7 9.2 7 12C7 14.8 9.2 17 12 17C14.8 17 17 14.8 17 12C17 9.2 14.8 7 12 7ZM12 9C13.7 9 15 10.3 15 12C15 13.7 13.7 15 12 15C10.3 15 9 13.7 9 12C9 10.3 10.3 9 12 9Z" />
+                                </svg>
+                            </a>
+                            <a href="#"
+                                style="width: 40px; height: 40px; background: var(--primary-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary); transition: all 0.3s;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M23 3.00005C22.0424 3.67552 20.9821 4.19216 19.86 4.53005C19.2577 3.83756 18.4573 3.34674 17.567 3.12397C16.6767 2.90121 15.7395 2.95724 14.8821 3.2845C14.0247 3.61176 13.2884 4.19445 12.773 4.95376C12.2575 5.71308 11.9877 6.61238 12 7.53005V8.53005C10.2426 8.57561 8.50127 8.18586 6.93101 7.39549C5.36074 6.60513 4.01032 5.43868 3 4.00005C3 4.00005 -1 13 8 17C5.94053 18.398 3.48716 19.099 1 19C10 24 21 19 21 7.50005C20.9991 7.2215 20.9723 6.94364 20.92 6.67005C21.9406 5.66354 22.6608 4.39276 23 3.00005Z" />
+                                </svg>
+                            </a>
+                            <a href="#"
+                                style="width: 40px; height: 40px; background: var(--primary-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary); transition: all 0.3s;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M16 8C17.5913 8 19.1174 8.63214 20.2426 9.75736C21.3679 10.8826 22 12.4087 22 14V21H18V14C18 13.4696 17.7893 12.9609 17.4142 12.5858C17.0391 12.2107 16.5304 12 16 12C15.4696 12 14.9609 12.2107 14.5858 12.5858C14.2107 12.9609 14 13.4696 14 14V21H10V14C10 12.4087 10.6321 10.8826 11.7574 9.75736C12.8826 8.63214 14.4087 8 16 8Z" />
+                                    <path d="M6 9H2V21H6V9Z" />
+                                    <path
+                                        d="M4 6C5.10457 6 6 5.10457 6 4C6 2.89543 5.10457 2 4 2C2.89543 2 2 2.89543 2 4C2 5.10457 2.89543 6 4 6Z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3 style="color: var(--primary-dark); margin-bottom: 20px; font-size: 1.5rem;">Envie uma Mensagem
+                    </h3>
+
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Nome</label>
+                            <input type="text" id="name" class="form-input" placeholder="Seu nome completo">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" class="form-input" placeholder="Seu endereço de email">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Assunto</label>
+                            <input type="text" id="subject" class="form-input" placeholder="Assunto da mensagem">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Mensagem</label>
+                            <textarea id="message" class="form-input form-textarea"
+                                placeholder="Sua mensagem"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn" style="width: 100%;">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-logo">
+                <span>💧</span> HydroClean
+            </div>
+
+            <ul class="footer-links">
+                <li><a href="#home" class="footer-link">Home</a></li>
+                <li><a href="#about" class="footer-link">Quem Somos</a></li>
+                <li><a href="#project" class="footer-link">Projeto</a></li>
+                <li><a href="#prototype" class="footer-link">Protótipo</a></li>
+                <li><a href="#challenges" class="footer-link">Desafios</a></li>
+                <li><a href="#results" class="footer-link">Resultados</a></li>
+                <li><a href="#contact" class="footer-link">Contato</a></li>
+            </ul>
+
+            <div class="footer-social">
+                <a href="#" class="footer-social-link">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M18 2H15C13.6739 2 12.4021 2.52678 11.4645 3.46447C10.5268 4.40215 10 5.67392 10 7V10H7V14H10V22H14V14H17L18 10H14V7C14 6.73478 14.1054 6.48043 14.2929 6.29289C14.4804 6.10536 14.7348 6 15 6H18V2Z" />
+                    </svg>
+                </a>
+                <a href="#" class="footer-social-link">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M7.8 2H16.2C19.4 2 22 4.6 22 7.8V16.2C22 19.4 19.4 22 16.2 22H7.8C4.6 22 2 19.4 2 16.2V7.8C2 4.6 4.6 2 7.8 2ZM16.2 4C18.3 4 20 5.7 20 7.8V16.2C20 18.3 18.3 20 16.2 20H7.8C5.7 20 4 18.3 4 16.2V7.8C4 5.7 5.7 4 7.8 4H16.2ZM12 7C9.2 7 7 9.2 7 12C7 14.8 9.2 17 12 17C14.8 17 17 14.8 17 12C17 9.2 14.8 7 12 7ZM12 9C13.7 9 15 10.3 15 12C15 13.7 13.7 15 12 15C10.3 15 9 13.7 9 12C9 10.3 10.3 9 12 9Z" />
+                    </svg>
+                </a>
+                <a href="#" class="footer-social-link">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M23 3.00005C22.0424 3.67552 20.9821 4.19216 19.86 4.53005C19.2577 3.83756 18.4573 3.34674 17.567 3.12397C16.6767 2.90121 15.7395 2.95724 14.8821 3.2845C14.0247 3.61176 13.2884 4.19445 12.773 4.95376C12.2575 5.71308 11.9877 6.61238 12 7.53005V8.53005C10.2426 8.57561 8.50127 8.18586 6.93101 7.39549C5.36074 6.60513 4.01032 5.43868 3 4.00005C3 4.00005 -1 13 8 17C5.94053 18.398 3.48716 19.099 1 19C10 24 21 19 21 7.50005C20.9991 7.2215 20.9723 6.94364 20.92 6.67005C21.9406 5.66354 22.6608 4.39276 23 3.00005Z" />
+                    </svg>
+                </a>
+                <a href="#" class="footer-social-link">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M16 8C17.5913 8 19.1174 8.63214 20.2426 9.75736C21.3679 10.8826 22 12.4087 22 14V21H18V14C18 13.4696 17.7893 12.9609 17.4142 12.5858C17.0391 12.2107 16.5304 12 16 12C15.4696 12 14.9609 12.2107 14.5858 12.5858C14.2107 12.9609 14 13.4696 14 14V21H10V14C10 12.4087 10.6321 10.8826 11.7574 9.75736C12.8826 8.63214 14.4087 8 16 8Z" />
+                        <path d="M6 9H2V21H6V9Z" />
+                        <path
+                            d="M4 6C5.10457 6 6 5.10457 6 4C6 2.89543 5.10457 2 4 2C2.89543 2 2 2.89543 2 4C2 5.10457 2.89543 6 4 6Z" />
+                    </svg>
+                </a>
+            </div>
+
+            <div class="copyright">
+                &copy; 2023 HydroClean. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="galleryModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body">
+                <img src="" alt="Imagem do protótipo" class="modal-image" id="modalImage">
+            </div>
+        </div>
+    </div>
+
+
+
+<script src="script.js"></script>
+</body>
